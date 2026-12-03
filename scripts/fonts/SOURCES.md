@@ -13,6 +13,7 @@ offline (CI never needs a network font fetch).
 | `NotoSansImperialAramaic.ttf` | Noto Sans Imperial Aramaic | linguae (Aramaic, in the Imperial script) | google/fonts `ofl/notosansimperialaramaic` |
 | `NotoNaskhArabic.ttf` | Noto Naskh Arabic | linguae (Classical Arabic, shaped via HarfBuzz) | google/fonts `ofl/notonaskharabic` |
 | `NotoSerifDevanagari.ttf` | Noto Serif Devanagari | linguae (Sanskrit, shaped via HarfBuzz) | google/fonts `ofl/notoserifdevanagari` |
+| `Jost.ttf` | Jost (variable, wght; the default instance) | banner candidates: a geometric sans for the role lines | google/fonts `ofl/jost` |
 | `NotoSerifSC-subset.ttf` | Noto Serif SC (subset) | linguae (Classical Chinese: 文 言) | built by `scripts/make-cjk-subset.mjs` from google/fonts `ofl/notoserifsc` |
 
 `NotoSerifSC-subset.ttf` is a ~2 KB subset holding only the two Han glyphs the
@@ -28,7 +29,8 @@ bakes the resulting glyph outlines to vector paths. See `scripts/shape.mjs`.
 
 Copyright for the Noto faces: © The Noto Project Authors
 (https://github.com/notofonts). Cinzel: © Natanael Gama (Ndiscovery). EB
-Garamond: © Georg Duffner and Octavio Pardo. All under the OFL 1.1 in `OFL.txt`.
+Garamond: © Georg Duffner and Octavio Pardo. Jost: © The Jost Project Authors
+(https://github.com/indestructible-type). All under the OFL 1.1 in `OFL.txt`.
 
 Cinzel and EB Garamond ship as variable fonts (a single `wght` axis); the
 generators bake the default instance (Regular) to vector paths via opentype.js,
