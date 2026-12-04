@@ -30,12 +30,7 @@
 
 ## PRAVIEL
 
-<table>
-<tr>
-<td width="150" align="center" valign="middle">
-  <a href="https://praviel.com"><img src="assets/praviel-icon.gif" width="120" alt="PRAVIEL app icon: an animated fresco angel" /></a>
-</td>
-<td valign="middle">
+<a href="https://praviel.com"><img src="assets/praviel-icon.gif" align="right" width="110" alt="PRAVIEL app icon: an animated fresco angel" /></a>
 
 *Meet the ancient world in its own words.*
 
@@ -50,10 +45,6 @@ Latin, Ancient Greek, and nine other ancient languages, taught the way apps teac
 <a href="https://x.com/PRAVIELApp"><img src="https://img.shields.io/badge/PRAVIEL_on_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="PRAVIEL on X" /></a>
 <a href="https://www.youtube.com/@PRAVIEL-App"><img src="https://img.shields.io/badge/PRAVIEL_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="PRAVIEL on YouTube" /></a>
 <a href="https://discord.gg/XhYdu2XvBs"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="PRAVIEL on Discord" /></a>
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 

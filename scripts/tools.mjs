@@ -78,6 +78,34 @@ export function requireSharp() {
 }
 
 /**
+ * puppeteer, for whole-page pictures of the README (scripts/page-shot.mjs).
+ * Not a dependency either, for the same reason as sharp.
+ *
+ *   PROFILE_PUPPETEER=/abs/path/node_modules/puppeteer
+ */
+export function requirePuppeteer() {
+  const candidates = [
+    process.env.PROFILE_PUPPETEER,
+    join(ROOT, 'node_modules', 'puppeteer'),
+    resolve(__dirname, '../../../praviel_files/praviel-website/node_modules/puppeteer'),
+  ].filter(Boolean);
+  for (const c of candidates) {
+    if (!existsSync(c)) continue;
+    try {
+      return require(c);
+    } catch (err) {
+      console.warn(`puppeteer at ${c} would not load: ${err.message}`);
+    }
+  }
+  throw new Error(
+    'No usable puppeteer. Fix it with one of:\n' +
+      '  npm i -D puppeteer                   (installs it into this repo)\n' +
+      '  PROFILE_PUPPETEER=/abs/path/node_modules/puppeteer\n' +
+      `Tried:\n  ${candidates.join('\n  ')}`,
+  );
+}
+
+/**
  * The first Chrome that exists and is executable. ~/bin/google-chrome is
  * excluded on purpose: it is a wrapper around a path that no longer exists,
  * so it sits on PATH and always fails.
