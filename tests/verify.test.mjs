@@ -46,6 +46,8 @@ test('CLI runs its checks from paths containing spaces and URL characters', (t) 
   mkdirSync(join(root, 'scripts'));
   const script = join(root, 'scripts', 'verify.mjs');
   copyFileSync(fileURLToPath(new URL('../scripts/verify.mjs', import.meta.url)), script);
+  // verify.mjs imports its sibling shelf.mjs (the shelf-table check).
+  copyFileSync(fileURLToPath(new URL('../scripts/shelf.mjs', import.meta.url)), join(root, 'scripts', 'shelf.mjs'));
   // Deliberately no assets/: actually running verification must fail before
   // reaching a generator. A skipped entry point incorrectly exits zero.
   const result = spawnSync(process.execPath, [script], {

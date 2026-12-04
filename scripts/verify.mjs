@@ -8,6 +8,9 @@
 //      overflow and grid-size assertions all exit nonzero from the generators)
 //   2. byte-stability: re-running the generators changes nothing
 //   3. no em or en dashes anywhere in the README or the assets
+//   5. the README's two shelf tables match scripts/shelf.json (added
+//      2026-12-03). make-shelf.mjs writes both from officina's index; this
+//      check is offline, so a hand edit to either fails here.
 //   4. every local file the README points at exists (added 2026-09-29). A
 //      renamed or deleted asset otherwise ships as a broken image on the
 //      public profile while every other check stays green. The daily job runs
@@ -30,6 +33,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join, relative } from 'node:path';
+import { readmeMatches } from './shelf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const DRIFTING = ['assets/sententia.svg', 'assets/stats.svg'];
@@ -103,6 +107,12 @@ export function missingReferences(root = ROOT) {
     .sort();
 }
 
+/** True when the README's shelf tables are what shelf.json renders. */
+export function shelfInSync(root = ROOT) {
+  const shelf = JSON.parse(readFileSync(join(root, 'scripts', 'shelf.json'), 'utf8'));
+  return readmeMatches(readFileSync(join(root, 'README.md'), 'utf8'), shelf);
+}
+
 export function verify({ quiet = false } = {}) {
   const say = (...a) => !quiet && console.log(...a);
   const before = hashAssets();
@@ -128,6 +138,11 @@ export function verify({ quiet = false } = {}) {
   const missing = missingReferences();
   if (missing.length) throw new Error(`README.md points at files that do not exist:\n  ${missing.join('\n  ')}`);
   say('references   ok');
+
+  if (!shelfInSync()) {
+    throw new Error('README.md shelf tables differ from scripts/shelf.json. Run node scripts/make-shelf.mjs, or fix the hand edit.');
+  }
+  say('shelf        ok');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

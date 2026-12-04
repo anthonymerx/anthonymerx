@@ -15,7 +15,8 @@
     "test": "node --test",
     "verify": "npm test && node scripts/verify.mjs",
     "shot": "node scripts/shot.mjs",
-    "cron": "node scripts/cron/run.mjs"
+    "cron": "node scripts/cron/run.mjs",
+    "shelf": "node scripts/make-shelf.mjs"
   },
   "devDependencies": {
     "generate-snake-animation": "^3.5.0",

@@ -1,0 +1,177 @@
+{
+  "_about": "The README's two collapsed shelf tables, in reading order. scripts/make-shelf.mjs checks this against officina's projects.json and rewrites the README between the shelf markers; npm run verify fails if the README and this file disagree.",
+  "gallery": [
+    "errorbars",
+    "tracelens",
+    "veil",
+    "fieldproof",
+    "horologium",
+    "splitscope"
+  ],
+  "tables": {
+    "rest": [
+      {
+        "repo": "contextscope",
+        "group": "AI engineering",
+        "line": "What fills an LLM context window, and why the prompt cache keeps missing."
+      },
+      {
+        "repo": "mcplint",
+        "group": "AI engineering",
+        "line": "Lints an MCP server's tools the way the model reads them."
+      },
+      {
+        "repo": "trainspotter",
+        "group": "AI engineering",
+        "line": "Reads a training run's logs and names what went wrong."
+      },
+      {
+        "repo": "mergeglass",
+        "group": "AI engineering",
+        "line": "Checks whether a LoRA update survived the merge, weight by weight, or quietly rounded away."
+      },
+      {
+        "repo": "flakemap",
+        "group": "Developer tools",
+        "line": "Finds the flaky tests in a CI history, with honest error bars."
+      },
+      {
+        "repo": "logdelta",
+        "group": "Developer tools",
+        "line": "Diffs logs by meaning, to show what the failing run did that the good one did not."
+      },
+      {
+        "repo": "ghostchars",
+        "group": "Developer tools",
+        "line": "Finds the characters you cannot see: Trojan Source, invisible Unicode, smuggled prompts."
+      },
+      {
+        "repo": "stutterscope",
+        "group": "Games",
+        "line": "The stutter that an average frame rate hides."
+      },
+      {
+        "repo": "am-i-unlucky",
+        "group": "Games",
+        "line": "Exact drop-rate and pity math: unlucky, or is it the system?"
+      }
+    ],
+    "ancient": [
+      {
+        "repo": "stoicheia",
+        "group": "Ancient world",
+        "line": "Euclid, Archimedes, and Pappus in Greek, Latin, and English, with working diagrams and the original printed pages."
+      },
+      {
+        "repo": "zygon",
+        "group": "Ancient world",
+        "line": "Archimedes' balance and floating bodies: operate them first, then read the conditions in Greek."
+      },
+      {
+        "repo": "gonia",
+        "group": "Ancient world",
+        "line": "Measured experiments in ancient architecture, from the Doric corner problem to Vitruvius' Ionic volute."
+      },
+      {
+        "repo": "embater",
+        "group": "Ancient world",
+        "line": "Greek temples drawn from Vitruvius' own rules, then checked against real buildings."
+      },
+      {
+        "repo": "syngraphe",
+        "group": "Ancient world",
+        "line": "Turns a Greek building specification, the Piraeus naval storehouse, into a measured drawing."
+      },
+      {
+        "repo": "dioptra",
+        "group": "Ancient world",
+        "line": "Hero's tunnel survey and distance counter, and Frontinus' Latin water pipes, tested by trial."
+      },
+      {
+        "repo": "pnigeus",
+        "group": "Ancient world",
+        "line": "The air regulator inside an ancient water organ, as Hero and Vitruvius describe it."
+      },
+      {
+        "repo": "pyknon",
+        "group": "Ancient world",
+        "line": "The ancient Greek interval that vanishes between modern piano keys, made audible."
+      },
+      {
+        "repo": "harmoniai",
+        "group": "Ancient world",
+        "line": "Hear Cleonides' seven octave species, and why today's Dorian was his Phrygian."
+      },
+      {
+        "repo": "sammu",
+        "group": "Ancient world",
+        "line": "An Old Babylonian procedure for retuning nine strings, one at a time, from manuscripts found at Ur."
+      },
+      {
+        "repo": "seked",
+        "group": "Ancient world",
+        "line": "Pyramid slopes from the Rhind papyrus in exact fractions, with the scribe's discrepancies left in."
+      },
+      {
+        "repo": "rajju",
+        "group": "Ancient world",
+        "line": "Cord geometry from the Sanskrit Śulbasūtras: a circle rule that runs large, and a ground staked out with a marked cord."
+      },
+      {
+        "repo": "grama",
+        "group": "Ancient world",
+        "line": "The two grāmas of early Indian music: lower one string by a śruti, then read the Sanskrit."
+      },
+      {
+        "repo": "haidao",
+        "group": "Ancient world",
+        "line": "Liu Hui's sea-island survey in Classical Chinese, and a divisor that passes one sighting and fails the next."
+      },
+      {
+        "repo": "shiguzhai",
+        "group": "Ancient world",
+        "line": "Ten ancient Chinese bronze bells: hear every reported pitch, and question the modern labels."
+      },
+      {
+        "repo": "planisphere",
+        "group": "Ancient world",
+        "line": "A printable star wheel for any latitude and any century, the sky over Babylon included."
+      },
+      {
+        "repo": "gnomon",
+        "group": "Ancient world",
+        "line": "Designs a working sundial for any place on Earth, ready to print or laser-cut."
+      },
+      {
+        "repo": "horos",
+        "group": "Ancient world",
+        "line": "Aristotle's counterexamples: two worlds with the same premises, and the one object that breaks the conclusion."
+      },
+      {
+        "repo": "traditio",
+        "group": "Ancient world",
+        "line": "Roman ownership cases from Gaius: change one fact, follow the title, then read the Latin."
+      },
+      {
+        "repo": "nautikon",
+        "group": "Ancient world",
+        "line": "An Athenian sea loan in Demosthenes' Greek: change the voyage and see what is still owed."
+      },
+      {
+        "repo": "psephos",
+        "group": "Ancient world",
+        "line": "Athenian juries by hand: the allotment, the secret ballot and the count, then the Greek that describes them."
+      },
+      {
+        "repo": "akzent",
+        "group": "Ancient world",
+        "line": "Verner's law, operated: move an old accent and watch the Gothic consonants answer."
+      },
+      {
+        "repo": "tonemirror",
+        "group": "Ancient world",
+        "line": "Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them."
+      }
+    ]
+  }
+}

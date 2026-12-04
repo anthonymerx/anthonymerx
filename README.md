@@ -116,6 +116,7 @@ Small tools, most of them running in the browser with nothing to install; four a
 <summary><strong>The rest of the shelf</strong>: context windows, MCP, LoRA merges, flaky tests, and more</summary>
 <br/>
 
+<!-- shelf:rest -->
 | Repository | What it is |
 | :-- | :-- |
 | [contextscope](https://github.com/antonsoo/contextscope) | What fills an LLM context window, and why the prompt cache keeps missing. |
@@ -127,6 +128,7 @@ Small tools, most of them running in the browser with nothing to install; four a
 | [ghostchars](https://github.com/antonsoo/ghostchars) | Finds the characters you cannot see: Trojan Source, invisible Unicode, smuggled prompts. |
 | [stutterscope](https://github.com/antonsoo/stutterscope) | The stutter that an average frame rate hides. |
 | [am-i-unlucky](https://github.com/antonsoo/am-i-unlucky) | Exact drop-rate and pity math: unlucky, or is it the system? |
+<!-- /shelf:rest -->
 
 </details>
 
@@ -134,15 +136,18 @@ Small tools, most of them running in the browser with nothing to install; four a
 <summary><strong>The ancient workshop</strong>: small laboratories for the sciences of the ancient world</summary>
 <br/>
 
+<!-- shelf:ancient -->
 | Repository | What it is |
 | :-- | :-- |
 | [stoicheia](https://github.com/antonsoo/stoicheia) | Euclid, Archimedes, and Pappus in Greek, Latin, and English, with working diagrams and the original printed pages. |
 | [zygon](https://github.com/antonsoo/zygon) | Archimedes' balance and floating bodies: operate them first, then read the conditions in Greek. |
 | [gonia](https://github.com/antonsoo/gonia) | Measured experiments in ancient architecture, from the Doric corner problem to Vitruvius' Ionic volute. |
+| [embater](https://github.com/antonsoo/embater) | Greek temples drawn from Vitruvius' own rules, then checked against real buildings. |
 | [syngraphe](https://github.com/antonsoo/syngraphe) | Turns a Greek building specification, the Piraeus naval storehouse, into a measured drawing. |
 | [dioptra](https://github.com/antonsoo/dioptra) | Hero's tunnel survey and distance counter, and Frontinus' Latin water pipes, tested by trial. |
 | [pnigeus](https://github.com/antonsoo/pnigeus) | The air regulator inside an ancient water organ, as Hero and Vitruvius describe it. |
 | [pyknon](https://github.com/antonsoo/pyknon) | The ancient Greek interval that vanishes between modern piano keys, made audible. |
+| [harmoniai](https://github.com/antonsoo/harmoniai) | Hear Cleonides' seven octave species, and why today's Dorian was his Phrygian. |
 | [sammu](https://github.com/antonsoo/sammu) | An Old Babylonian procedure for retuning nine strings, one at a time, from manuscripts found at Ur. |
 | [seked](https://github.com/antonsoo/seked) | Pyramid slopes from the Rhind papyrus in exact fractions, with the scribe's discrepancies left in. |
 | [rajju](https://github.com/antonsoo/rajju) | Cord geometry from the Sanskrit Śulbasūtras: a circle rule that runs large, and a ground staked out with a marked cord. |
@@ -151,7 +156,13 @@ Small tools, most of them running in the browser with nothing to install; four a
 | [shiguzhai](https://github.com/antonsoo/shiguzhai) | Ten ancient Chinese bronze bells: hear every reported pitch, and question the modern labels. |
 | [planisphere](https://github.com/antonsoo/planisphere) | A printable star wheel for any latitude and any century, the sky over Babylon included. |
 | [gnomon](https://github.com/antonsoo/gnomon) | Designs a working sundial for any place on Earth, ready to print or laser-cut. |
+| [horos](https://github.com/antonsoo/horos) | Aristotle's counterexamples: two worlds with the same premises, and the one object that breaks the conclusion. |
+| [traditio](https://github.com/antonsoo/traditio) | Roman ownership cases from Gaius: change one fact, follow the title, then read the Latin. |
+| [nautikon](https://github.com/antonsoo/nautikon) | An Athenian sea loan in Demosthenes' Greek: change the voyage and see what is still owed. |
+| [psephos](https://github.com/antonsoo/psephos) | Athenian juries by hand: the allotment, the secret ballot and the count, then the Greek that describes them. |
+| [akzent](https://github.com/antonsoo/akzent) | Verner's law, operated: move an old accent and watch the Gothic consonants answer. |
 | [tonemirror](https://github.com/antonsoo/tonemirror) | Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them. |
+<!-- /shelf:ancient -->
 
 </details>
 
