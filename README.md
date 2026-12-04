@@ -10,20 +10,20 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/tonymercer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/anthonymerx"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+<a href="https://www.linkedin.com/in/tonymercer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Anthony on LinkedIn" /></a>
+<a href="https://x.com/anthonymerx"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Anthony on X" /></a>
 <a href="https://www.youtube.com/@anthonymerx"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Anthony on YouTube" /></a>
 <a href="https://huggingface.co/tonymerx"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Anthony on Hugging Face" /></a>
 <a href="https://leetcode.com/u/tonymerx/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="Anthony on LeetCode" /></a>
-<a href="mailto:anthony@praviel.com"><img src="https://img.shields.io/badge/anthony@praviel.com-6E1818?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMCA0SDRjLTEuMSAwLTEuOTkuOS0xLjk5IDJMMiAxOGMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjZjMC0xLjEtLjktMi0yLTJ6bTAgNGwtOCA1LTgtNVY2bDggNSA4LTV2MnoiLz48L3N2Zz4%3D&logoColor=white" alt="Email" /></a>
+<a href="mailto:anthony@praviel.com"><img src="https://img.shields.io/badge/anthony@praviel.com-6E1818?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMCA0SDRjLTEuMSAwLTEuOTkuOS0xLjk5IDJMMiAxOGMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjZjMC0xLjEtLjktMi0yLTJ6bTAgNGwtOCA1LTgtNVY2bDggNSA4LTV2MnoiLz48L3N2Zz4%3D&logoColor=white" alt="Email Anthony" /></a>
 
 </div>
 
 ## About
 
-- **Founder & CEO of [PRAVIEL](https://praviel.com).** I am building a revival of the classical world, starting with its languages: Latin, Greek, Egyptian, and more, taught as living, spoken languages. 4,000+ unique devices in six months, zero paid acquisition.
-- **AI/ML and software engineer.** Master's in AI from Tokyo Tech (speech recognition), production ML at Quantiphi, then LLM agents and safety research. I take contract work too.
-- **Open source, because I like to build.** Small tools for people who build with LLMs, a workshop for the sciences of the ancient world, and fixes merged into ESPnet, Kornia, Pipecat, raylib, and others.
+- **Founder & CEO of [PRAVIEL](https://praviel.com)**, where I am building a revival of the classical world, starting with its languages: Latin, Greek, Egyptian, and more, taught as living, spoken languages. 4,000+ unique devices in six months, zero paid acquisition.
+- **AI/ML and software engineer.** Master's in AI from Tokyo Tech (speech recognition), production ML at Quantiphi, then LLM agents and safety research. I take select contract work too.
+- **Open source, because I like to build.** Small tools for people who build with LLMs, a workshop for the ancient world, and fixes merged into ESPnet, pyannote.audio, Kornia, Pipecat, raylib, and others.
 - **AGI** has had my attention for over a decade. As a kid I meant to be a physics professor, until I figured physics would get further with AI. Still into physics, math, philosophy, history, and music.
 
 <img src="assets/divider-gold.svg" alt="" width="100%" />
@@ -37,7 +37,7 @@
 </td>
 <td valign="middle">
 
-*The old languages, out loud again.*
+*Meet the ancient world in its own words.*
 
 Latin, Ancient Greek, and nine other ancient languages, taught the way apps teach modern ones: a few minutes a day, from the first letters to real texts. Every line is spoken in the language's own tradition, the conversations are with historical personas, and any word in a real text opens at a tap. Built for beginners, drawn from curated sources. Free on web, iPhone, and Android.
 
@@ -133,7 +133,7 @@ Small tools, most of them running in the browser with nothing to install; four a
 </details>
 
 <details>
-<summary><strong>The ancient workshop</strong>: small laboratories for the sciences of the ancient world</summary>
+<summary><strong>The ancient workshop</strong>: small laboratories for the ancient world, from its mathematics and machines to its music and law</summary>
 <br/>
 
 <!-- shelf:ancient -->
@@ -187,8 +187,8 @@ Small tools, most of them running in the browser with nothing to install; four a
 Merged into other people's projects by their maintainers. Three favorites:
 
 - **ESPnet** ([#6865](https://github.com/espnet/espnet/pull/6865)): a training run that had stopped early trained one more epoch every time it was resumed. Stopped now means stopped.
+- **pyannote.audio** ([#2077](https://github.com/pyannote/pyannote-audio/pull/2077)): the ToTaToNet separation model built its classifier for one width only, so any other documented width crashed on the first forward pass. It now follows the width it was given.
 - **Pipecat** ([#5989](https://github.com/pipecat-ai/pipecat/pull/5989)): Deepgram's HTTP voice could end a chunk halfway through a 16-bit sample, and a voice agent could go mute for the rest of the call.
-- **raylib** ([#6198](https://github.com/raysan5/raylib/pull/6198), [#6199](https://github.com/raysan5/raylib/pull/6199)): BDF fonts load without crashing, and a malformed OBJ model no longer sends the loader reading past its own vertices.
 
 <details>
 <summary><strong>Every project, by field</strong></summary>
@@ -233,16 +233,6 @@ Merged into other people's projects by their maintainers. Three favorites:
 <img src="assets/divider-gold.svg" alt="" width="100%" />
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/tonymercer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/anthonymerx"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
-<a href="https://www.youtube.com/@anthonymerx"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Anthony on YouTube" /></a>
-<a href="https://huggingface.co/tonymerx"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Anthony on Hugging Face" /></a>
-<a href="https://leetcode.com/u/tonymerx/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="Anthony on LeetCode" /></a>
-<a href="mailto:anthony@praviel.com"><img src="https://img.shields.io/badge/anthony@praviel.com-6E1818?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMCA0SDRjLTEuMSAwLTEuOTkuOS0xLjk5IDJMMiAxOGMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjZjMC0xLjEtLjktMi0yLTJ6bTAgNGwtOCA1LTgtNVY2bDggNSA4LTV2MnoiLz48L3N2Zz4%3D&logoColor=white" alt="Email" /></a>
-<a href="https://praviel.com"><img src="https://img.shields.io/badge/praviel.com-8B1E1E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-
-<br/><br/>
 
 <sub>Drawn by code in <a href="https://github.com/antonsoo/antonsoo/tree/main/scripts">/scripts</a>, Greek and all.</sub>
 
