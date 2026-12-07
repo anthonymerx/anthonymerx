@@ -1,0 +1,87 @@
+[
+  {
+    "id": "C-gouache-dusk",
+    "face": "sans",
+    "master": "r3-a-matte-dusk.png",
+    "cropX": 0.5,
+    "cx": 400,
+    "cy": 140,
+    "maxW": 520,
+    "colors": {
+      "name": "#F4ECDC",
+      "role1": "#EAD9B8",
+      "role2": "#CDC1A8",
+      "rule": "#D9C089",
+      "frame": "rgba(255,255,255,0.12)"
+    },
+    "alt": "a Doric temple on a moonlit plain at dusk, painted in 1960s space gouache, with two suited figures walking toward its steps"
+  },
+  {
+    "id": "E-fresco-red",
+    "face": "serif",
+    "master": "r2-g-fresco.png",
+    "cropX": 0.5,
+    "cx": 455,
+    "cy": 183,
+    "maxW": 540,
+    "colors": {
+      "name": "#F6EAD3",
+      "role1": "#E8C97E",
+      "role2": "#EBDDC4",
+      "rule": "#E0B45A",
+      "frame": "rgba(40,10,5,0.35)"
+    },
+    "alt": "a red Pompeian fresco wall with a column and a framed vignette of a rocket rising over an island temple"
+  },
+  {
+    "id": "A-fresco-ochre",
+    "face": "serif",
+    "master": "r3-g-fresco-ochre.png",
+    "cropX": 0.5,
+    "cx": 585,
+    "cy": 160,
+    "maxW": 540,
+    "colors": {
+      "name": "#2E1A0E",
+      "role1": "#7E1C17",
+      "role2": "#4A3320",
+      "rule": "#7E1C17",
+      "frame": "rgba(60,30,10,0.35)"
+    },
+    "alt": "an ochre Pompeian fresco with a framed vignette of a white rocket climbing from a cypress island with a round temple"
+  },
+  {
+    "id": "B-mosaic",
+    "face": "serif",
+    "master": "r2-f-mosaic-two.png",
+    "cropX": 0.5,
+    "cx": 560,
+    "cy": 170,
+    "maxW": 440,
+    "colors": {
+      "name": "#2A2521",
+      "role1": "#8F3720",
+      "role2": "#4C4640",
+      "rule": "#8F3720",
+      "frame": "rgba(40,30,20,0.35)"
+    },
+    "alt": "a Roman floor mosaic of a ringed planet, two dolphins, a rocket and a crescent moon inside a running-wave border"
+  },
+  {
+    "id": "D-screenprint",
+    "face": "sans",
+    "master": "r2-b-screenprint-aqueduct.png",
+    "cropX": 0.5,
+    "cx": 450,
+    "cy": 140,
+    "maxW": 560,
+    "colors": {
+      "name": "#1E1A17",
+      "role1": "#A3201B",
+      "role2": "#3B3330",
+      "rule": "#C69A2E",
+      "frame": "rgba(40,30,20,0.30)"
+    },
+    "alt": "a three-ink screenprint of a red rocket and a gold crescent over a black aqueduct"
+  }
+]

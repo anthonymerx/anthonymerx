@@ -2,12 +2,37 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
-import { readSchedule, ABANDON_GRACE_MS } from '../scripts/cron/config.mjs';
+import { readSchedule, nextTick, ABANDON_GRACE_MS } from '../scripts/cron/config.mjs';
 
 test('defaults preserve the daily schedule and retry policy', () => {
   assert.deepEqual(readSchedule({}), {
     at: '06:17', hour: 6, minute: 17, jobTimeoutMs: 900_000, retryMs: 600_000,
+    bannerHourly: true, bannerTimeoutMs: 300_000,
   });
+});
+
+test('the banner ticks every hour at the daily minute; the daily hour runs the full job', () => {
+  const schedule = readSchedule({});
+  const at = (h, m, s = 0) => new Date(Date.UTC(2026, 11, 7, h, m, s));
+  assert.deepEqual(nextTick(schedule, at(4, 16)), { at: at(4, 17), task: 'banner' });
+  assert.deepEqual(nextTick(schedule, at(4, 17)), { at: at(5, 17), task: 'banner' });
+  assert.deepEqual(nextTick(schedule, at(5, 30)), { at: at(6, 17), task: 'daily' });
+  assert.deepEqual(nextTick(schedule, at(23, 40)), { at: new Date(Date.UTC(2026, 11, 8, 0, 17)), task: 'banner' });
+});
+
+test('PROFILE_BANNER_HOURLY=0 restores the once-a-day schedule', () => {
+  const schedule = readSchedule({ PROFILE_BANNER_HOURLY: '0' });
+  assert.equal(schedule.bannerHourly, false);
+  const at = (d, h, m) => new Date(Date.UTC(2026, 11, d, h, m));
+  assert.deepEqual(nextTick(schedule, at(7, 4, 16)), { at: at(7, 6, 17), task: 'daily' });
+  assert.deepEqual(nextTick(schedule, at(7, 6, 17)), { at: at(8, 6, 17), task: 'daily' });
+});
+
+test('rejects a banner switch that is neither 0 nor 1, and a bad banner timeout', () => {
+  for (const value of ['yes', 'true', '2', ' ']) {
+    assert.throws(() => readSchedule({ PROFILE_BANNER_HOURLY: value }), /PROFILE_BANNER_HOURLY/, value);
+  }
+  assert.throws(() => readSchedule({ PROFILE_BANNER_TIMEOUT_MS: '0' }), /PROFILE_BANNER_TIMEOUT_MS/);
 });
 
 test('accepts both ends of the UTC day', () => {

@@ -20,13 +20,20 @@
 //                    because the job commits nothing when nothing changed
 //   PROFILE_JOB_TIMEOUT_MS  watchdog per attempt, default 15 minutes
 //   PROFILE_RETRY_MS        wait before the single retry, default 10 minutes
+//   PROFILE_BANNER_HOURLY   "0" to hang the banner only with the daily job;
+//                           by default it changes every hour, at the daily
+//                           job's minute (run.mjs with PROFILE_TASK=banner)
+//   PROFILE_BANNER_TIMEOUT_MS  watchdog for that hourly run, default 5 minutes
+//
+// The hourly run writes one file to the output branch and is tried once: a
+// missed hour leaves the previous design up, and the next hour fixes it.
 // Times must use two-digit HH:MM. Durations must be whole milliseconds within
 // Node's timer range (including watchdog grace); invalid values fail on boot.
 
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { readSchedule, KILL_GRACE_MS, ABANDON_GRACE_MS } from './config.mjs';
+import { readSchedule, nextTick, KILL_GRACE_MS, ABANDON_GRACE_MS } from './config.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const JOB = join(HERE, 'run.mjs');
@@ -37,20 +44,13 @@ try {
   console.error(err.message);
   process.exit(1);
 }
-const { at: AT, hour: HH, minute: MM, jobTimeoutMs: JOB_TIMEOUT_MS, retryMs: RETRY_MS } = schedule;
+const {
+  at: AT, minute: MM, jobTimeoutMs: JOB_TIMEOUT_MS, retryMs: RETRY_MS,
+  bannerHourly: BANNER_HOURLY, bannerTimeoutMs: BANNER_TIMEOUT_MS,
+} = schedule;
 
 const stamp = () => new Date().toISOString().slice(11, 19);
 const log = (...a) => console.log(`[${stamp()}]`, ...a);
-
-/** Milliseconds until the next HH:MM UTC, always recomputed from the clock. */
-function untilNext() {
-  const now = new Date();
-  const next = new Date(
-    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), HH, MM, 0, 0),
-  );
-  if (next <= now) next.setUTCDate(next.getUTCDate() + 1);
-  return { ms: next - now, at: next };
-}
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -62,10 +62,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  * and talks to the GitHub API, so a stalled clone or a hung socket is a real
  * possibility however many timeouts those calls carry.
  */
-function runJob() {
+function runJob(task = 'daily', timeoutMs = JOB_TIMEOUT_MS) {
   return new Promise((resolve) => {
-    log('starting the daily job');
-    const child = spawn(process.execPath, [JOB], { stdio: 'inherit' });
+    log(`starting the ${task} job`);
+    const child = spawn(process.execPath, [JOB], { stdio: 'inherit', env: { ...process.env, PROFILE_TASK: task } });
     const timers = [];
     let settled = false;
 
@@ -79,13 +79,13 @@ function runJob() {
 
     timers.push(
       setTimeout(() => {
-        log(`job still running after ${(JOB_TIMEOUT_MS / 60_000).toFixed(0)} minutes, terminating it`);
+        log(`job still running after ${(timeoutMs / 60_000).toFixed(0)} minutes, terminating it`);
         child.kill('SIGTERM');
-      }, JOB_TIMEOUT_MS),
-      setTimeout(() => child.kill('SIGKILL'), JOB_TIMEOUT_MS + KILL_GRACE_MS),
+      }, timeoutMs),
+      setTimeout(() => child.kill('SIGKILL'), timeoutMs + KILL_GRACE_MS),
       // Last resort. If even SIGKILL leaves us without an exit event, give up
       // on the child rather than on every future run.
-      setTimeout(() => finish(1, 'job abandoned: it did not exit after SIGKILL'), JOB_TIMEOUT_MS + ABANDON_GRACE_MS),
+      setTimeout(() => finish(1, 'job abandoned: it did not exit after SIGKILL'), timeoutMs + ABANDON_GRACE_MS),
     );
 
     child.on('exit', (code, signal) =>
@@ -109,14 +109,16 @@ async function runWithRetry() {
   return code;
 }
 
-log(`scheduler up, daily at ${AT} UTC`);
+log(`scheduler up, daily at ${AT} UTC${BANNER_HOURLY ? `, banner every hour at :${String(MM).padStart(2, '0')}` : ''}`);
 if (process.env.RUN_ON_BOOT !== '0') await runWithRetry();
 
 for (;;) {
-  const { ms, at } = untilNext();
-  log(`next run ${at.toISOString()} (in ${(ms / 3600000).toFixed(2)}h)`);
+  const { at, task } = nextTick(schedule);
+  const ms = Math.max(0, at - new Date());
+  log(`next run ${at.toISOString()}, ${task} (in ${(ms / 3600000).toFixed(2)}h)`);
   await sleep(ms);
-  await runWithRetry();
+  if (task === 'daily') await runWithRetry();
+  else if ((await runJob('banner', BANNER_TIMEOUT_MS)) !== 0) log('banner job failed; the next hour tries again');
   // Guard against a run that finishes inside the same minute it started, which
   // would otherwise recompute to a delay of ~0 and fire again immediately.
   await sleep(61_000);

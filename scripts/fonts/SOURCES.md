@@ -13,7 +13,7 @@ offline (CI never needs a network font fetch).
 | `NotoSansImperialAramaic.ttf` | Noto Sans Imperial Aramaic | linguae (Aramaic, in the Imperial script) | google/fonts `ofl/notosansimperialaramaic` |
 | `NotoNaskhArabic.ttf` | Noto Naskh Arabic | linguae (Classical Arabic, shaped via HarfBuzz) | google/fonts `ofl/notonaskharabic` |
 | `NotoSerifDevanagari.ttf` | Noto Serif Devanagari | linguae (Sanskrit, shaped via HarfBuzz) | google/fonts `ofl/notoserifdevanagari` |
-| `Jost.ttf` | Jost (variable, wght; the default instance) | banner candidates: a geometric sans for the role lines | google/fonts `ofl/jost` |
+| `Jost.ttf` | Jost (variable, wght; the default instance) | banner: the role lines of the designs set in a geometric sans | google/fonts `ofl/jost` |
 | `NotoSerifSC-subset.ttf` | Noto Serif SC (subset) | linguae (Classical Chinese: 文 言) | built by `scripts/make-cjk-subset.mjs` from google/fonts `ofl/notoserifsc` |
 
 `NotoSerifSC-subset.ttf` is a ~2 KB subset holding only the two Han glyphs the

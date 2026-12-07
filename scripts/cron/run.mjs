@@ -8,7 +8,8 @@
 // this repository owns.
 //
 //   node scripts/cron/run.mjs           # the real thing
-//   DRY_RUN=1 node scripts/cron/run.mjs # everything except the two pushes
+//   DRY_RUN=1 node scripts/cron/run.mjs # everything except the pushes
+//   PROFILE_TASK=banner node scripts/cron/run.mjs  # only hang this hour's banner
 //
 // Environment: GH_TOKEN (required), PROFILE_USER, PROFILE_REPO, and
 // PROFILE_REMOTE, which overrides the clone URL. Point that at a local bare
@@ -21,16 +22,24 @@
 // used, so `npm run verify` both rotates the card and proves every other asset
 // still matches its generator. That check used to be verify.yml's job and is
 // now the only automated guard the generators have.
+//
+// THE BANNER. main holds five banner designs (assets/banner/<id>.svg, listed in
+// scripts/banners.json) and the README shows output/banner.svg, as it shows the
+// snake. Every run copies the design for the current UTC hour there; the daemon
+// also runs that step alone every hour. Hourly commits go to output, not main,
+// so main's history stays readable.
 
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { designForHour } from './rotation.mjs';
 
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 const USER = process.env.PROFILE_USER || 'antonsoo';
 const REPO = process.env.PROFILE_REPO || 'antonsoo/antonsoo';
 const DRY_RUN = !!process.env.DRY_RUN;
+const TASK = process.env.PROFILE_TASK || 'daily';
 const AUTHOR_NAME = process.env.PROFILE_AUTHOR_NAME || 'praviel-scriptorium';
 const AUTHOR_EMAIL = process.env.PROFILE_AUTHOR_EMAIL || 'anthony@praviel.com';
 
@@ -47,6 +56,10 @@ const API_TIMEOUT_MS = 30_000;
 
 if (!TOKEN) {
   console.error('GH_TOKEN is not set. Nothing can be fetched or pushed without it.');
+  process.exit(1);
+}
+if (TASK !== 'daily' && TASK !== 'banner') {
+  console.error(`PROFILE_TASK must be daily or banner, got ${JSON.stringify(TASK)}`);
   process.exit(1);
 }
 
@@ -87,19 +100,24 @@ function npm(cwd, args, timeout = NPM_TIMEOUT_MS) {
   }
 }
 
-async function api(path) {
+async function request(path, accept) {
   // Node's fetch has no default timeout; without this a hung socket waits forever.
   const res = await fetch(`https://api.github.com/${path}`, {
     signal: AbortSignal.timeout(API_TIMEOUT_MS),
     headers: {
       Authorization: `Bearer ${TOKEN}`,
-      Accept: 'application/vnd.github+json',
+      Accept: accept,
       'User-Agent': `${USER}-profile-cron`,
     },
   });
   if (!res.ok) throw new Error(`GET ${path} -> ${res.status} ${res.statusText}`);
-  return res.json();
+  return res;
 }
+
+const api = async (path) => (await request(path, 'application/vnd.github+json')).json();
+/** A file on main, as committed. */
+const fileOnMain = async (path) =>
+  (await request(`repos/${REPO}/contents/${path}?ref=main`, 'application/vnd.github.raw')).text();
 
 /** Follower count, join year and public non-fork repo count, as tabula.yml counted them. */
 async function ledger() {
@@ -213,22 +231,57 @@ function redrawSnake(work, mainDir) {
   commitAndPush(dir, ['snake.svg', 'snake-dark.svg'], 'chore(snake): redraw the contribution snake', 'output');
 }
 
+// -------------------------------------------------------------------- banner
+
+/**
+ * Copy this hour's design to output/banner.svg. The daily run reads the designs
+ * from its own clone of main; the hourly run fetches the two files it needs
+ * rather than cloning main 24 times a day.
+ */
+async function hangBanner(work, mainDir) {
+  const read = mainDir
+    ? async (path) => readFileSync(join(mainDir, path), 'utf8')
+    : fileOnMain;
+  const ids = JSON.parse(await read('scripts/banners.json')).map((d) => d.id);
+  const id = designForHour(ids);
+  const svg = await read(`assets/banner/${id}.svg`);
+  if (!svg.startsWith('<svg')) throw new Error(`assets/banner/${id}.svg is not an SVG`);
+
+  const dir = join(work, 'banner');
+  log(`hanging ${id}`);
+  git(work, ['clone', '--depth', '1', '--branch', 'output', remote, dir]);
+  writeFileSync(join(dir, 'banner.svg'), svg, 'utf8');
+  commitAndPush(dir, ['banner.svg'], `chore(banner): hang ${id} for the hour`, 'output');
+}
+
 // ----------------------------------------------------------------------- main
 
 const work = mkdtempSync(join(tmpdir(), 'profile-cron-'));
 const failures = [];
 
 try {
-  const mainDir = await rotateAndRefresh(work);
-  // Deliberately after the push above: a GitHub API hiccup while drawing the
-  // snake must not cost the day its quote card.
-  try {
-    redrawSnake(work, mainDir);
-  } catch (err) {
-    failures.push(`snake: ${redact(err.message)}`);
+  let mainDir = null;
+  if (TASK === 'daily') {
+    try {
+      mainDir = await rotateAndRefresh(work);
+      // Deliberately after the push above: a GitHub API hiccup while drawing the
+      // snake must not cost the day its quote card.
+      try {
+        redrawSnake(work, mainDir);
+      } catch (err) {
+        failures.push(`snake: ${redact(err.message)}`);
+      }
+    } catch (err) {
+      failures.push(`main: ${redact(err.message)}`);
+    }
   }
-} catch (err) {
-  failures.push(`main: ${redact(err.message)}`);
+  // Last, and on its own: nothing above may cost the hour its banner, and a
+  // banner failure must not cost the day its card.
+  try {
+    await hangBanner(work, mainDir);
+  } catch (err) {
+    failures.push(`banner: ${redact(err.message)}`);
+  }
 } finally {
   rmSync(work, { recursive: true, force: true });
 }

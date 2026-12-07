@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="Anthony Mercer, Founder and CEO of PRAVIEL, AI/ML and software engineer. Above the name, the position of San Francisco: 37 degrees 46 minutes north, 122 degrees 25 minutes west. Behind it, a faint sea chart in Mercator's projection, crossed by rhumb lines." width="100%" />
+<img src="https://raw.githubusercontent.com/antonsoo/antonsoo/output/banner.svg" alt="Anthony Mercer, Founder and CEO of PRAVIEL, AI/ML and software engineer, over one of five paintings of the classical world as the 1960s imagined the future. A different one hangs each hour." width="100%" />
 
 <br/>
 
