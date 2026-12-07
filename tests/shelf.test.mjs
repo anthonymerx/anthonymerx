@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { planShelf, renderTable, rewriteReadme, readmeMatches, tableFor } from '../scripts/shelf.mjs';
 import { shelfInSync } from '../scripts/verify.mjs';
 
-const p = (name, group, status = 'published') => ({ name, group, status, repoUrl: `https://github.com/antonsoo/${name}` });
+const p = (name, group, status = 'published') => ({ name, group, status, repoUrl: `https://github.com/anthonymerx/${name}` });
 const shelf = {
   gallery: ['g1'],
   tables: {
@@ -24,7 +24,7 @@ test('groups follow officina: the ancient world in its own table, everything els
 test('the tables are rewritten between their markers and nowhere else', () => {
   const out = rewriteReadme(readme, shelf);
   assert.ok(out.startsWith('intro\n<!-- shelf:rest -->\n| Repository | What it is |'));
-  assert.ok(out.includes('| [old1](https://github.com/antonsoo/old1) | Two. |\n<!-- /shelf:ancient -->\nend\n'));
+  assert.ok(out.includes('| [old1](https://github.com/anthonymerx/old1) | Two. |\n<!-- /shelf:ancient -->\nend\n'));
   assert.ok(!out.includes('stale'));
   assert.ok(readmeMatches(out, shelf));
   assert.equal(rewriteReadme(out, shelf), out);

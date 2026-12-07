@@ -15,7 +15,7 @@ export function renderTable(rows) {
   const lines = ['| Repository | What it is |', '| :-- | :-- |'];
   for (const { repo, line } of rows) {
     if (/[|\n]/.test(line)) throw new Error(`shelf line for ${repo} contains a pipe or a newline`);
-    lines.push(`| [${repo}](https://github.com/antonsoo/${repo}) | ${line} |`);
+    lines.push(`| [${repo}](https://github.com/anthonymerx/${repo}) | ${line} |`);
   }
   return lines.join('\n');
 }

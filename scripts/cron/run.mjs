@@ -36,8 +36,8 @@ import { join } from 'node:path';
 import { designForHour } from './rotation.mjs';
 
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
-const USER = process.env.PROFILE_USER || 'antonsoo';
-const REPO = process.env.PROFILE_REPO || 'antonsoo/antonsoo';
+const USER = process.env.PROFILE_USER || 'anthonymerx';
+const REPO = process.env.PROFILE_REPO || 'anthonymerx/anthonymerx';
 const DRY_RUN = !!process.env.DRY_RUN;
 const TASK = process.env.PROFILE_TASK || 'daily';
 const AUTHOR_NAME = process.env.PROFILE_AUTHOR_NAME || 'praviel-scriptorium';

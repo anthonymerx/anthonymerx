@@ -42,7 +42,7 @@ for (const f of readdirSync(join(ROOT, 'assets')).filter((n) => n.endsWith('.svg
   writeFileSync(join(staticDir, f), staticize(readFileSync(join(ROOT, 'assets', f), 'utf8')));
 }
 const rendered = execFileSync('gh', ['api', 'markdown', '--input', '-'], {
-  input: JSON.stringify({ text: readFileSync(readme, 'utf8'), mode: 'markdown', context: 'antonsoo/antonsoo' }),
+  input: JSON.stringify({ text: readFileSync(readme, 'utf8'), mode: 'markdown', context: 'anthonymerx/anthonymerx' }),
   encoding: 'utf8', maxBuffer: 64 * 1024 * 1024,
 }).replace(/src="assets\/([a-z0-9-]+\.svg)"/g, (_, f) => `src="${pathToFileURL(join(staticDir, f)).href}"`);
 

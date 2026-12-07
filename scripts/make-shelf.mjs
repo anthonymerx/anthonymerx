@@ -4,7 +4,7 @@
 //
 //   node scripts/make-shelf.mjs
 //
-// Reads https://antonsoo.github.io/officina/projects.json, keeps the tools
+// Reads https://anthonymerx.github.io/officina/projects.json, keeps the tools
 // officina marks published whose repository answers, and whose Pages demo
 // answers when it has one (a library with no demo, such as mergeglass, still
 // counts), then checks scripts/shelf.json against that set. A published tool
@@ -19,7 +19,7 @@ import { dirname, join } from 'node:path';
 import { planShelf, rewriteReadme } from './shelf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const INDEX = 'https://antonsoo.github.io/officina/projects.json';
+const INDEX = 'https://anthonymerx.github.io/officina/projects.json';
 const SHELF = join(ROOT, 'scripts', 'shelf.json');
 const README = join(ROOT, 'README.md');
 

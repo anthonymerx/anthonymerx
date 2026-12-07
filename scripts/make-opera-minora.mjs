@@ -38,7 +38,7 @@ const frame = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" 
 </svg>`);
 
 async function fetchOg(repo) {
-  const url = `https://raw.githubusercontent.com/antonsoo/${repo}/main/docs/assets/og.png`;
+  const url = `https://raw.githubusercontent.com/anthonymerx/${repo}/main/docs/assets/og.png`;
   const res = await fetch(url, { signal: AbortSignal.timeout(30_000) });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return Buffer.from(await res.arrayBuffer());

@@ -1,12 +1,12 @@
 <!--
-  github.com/antonsoo  ·  profile README
+  github.com/anthonymerx  ·  profile README
   The banner and the cards are drawn by code in this repo (/scripts), every
   glyph baked to vector paths, so the Greek renders the same everywhere.
 -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/antonsoo/antonsoo/output/banner.svg" alt="Anthony Mercer, Founder and CEO of PRAVIEL, AI/ML and software engineer, over one of five paintings of the classical world as the 1960s imagined the future. A different one hangs each hour." width="100%" />
+<img src="https://raw.githubusercontent.com/anthonymerx/anthonymerx/output/banner.svg" alt="Anthony Mercer, Founder and CEO of PRAVIEL, AI/ML and software engineer, over one of five paintings of the classical world as the 1960s imagined the future. A different one hangs each hour." width="100%" />
 
 <br/>
 
@@ -64,40 +64,40 @@ Latin, Ancient Greek, and nine other ancient languages, taught the way apps teac
 
 ## Open source
 
-Small tools, most of them running in the browser with nothing to install; four also run as [Hugging Face Spaces](https://huggingface.co/collections/tonymerx/engineering-workbenches). The whole shelf, with pictures: **[antonsoo.github.io/officina](https://antonsoo.github.io/officina/)**.
+Small tools, most of them running in the browser with nothing to install; four also run as [Hugging Face Spaces](https://huggingface.co/collections/tonymerx/engineering-workbenches). The whole shelf, with pictures: **[anthonymerx.github.io/officina](https://anthonymerx.github.io/officina/)**.
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://antonsoo.github.io/errorbars/"><img src="assets/opera-minora/errorbars.jpg" width="100%" alt="errorbars: a calculator answering how many eval questions a comparison needs" /></a>
-<br/><strong><a href="https://github.com/antonsoo/errorbars">errorbars</a></strong><br/>
+<a href="https://anthonymerx.github.io/errorbars/"><img src="assets/opera-minora/errorbars.jpg" width="100%" alt="errorbars: a calculator answering how many eval questions a comparison needs" /></a>
+<br/><strong><a href="https://github.com/anthonymerx/errorbars">errorbars</a></strong><br/>
 <sub>Error bars for LLM evals, and how many questions you actually need.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://antonsoo.github.io/tracelens/"><img src="assets/opera-minora/tracelens.jpg" width="100%" alt="tracelens: an agent run drawn as a timeline of model and tool calls" /></a>
-<br/><strong><a href="https://github.com/antonsoo/tracelens">tracelens</a></strong><br/>
+<a href="https://anthonymerx.github.io/tracelens/"><img src="assets/opera-minora/tracelens.jpg" width="100%" alt="tracelens: an agent run drawn as a timeline of model and tool calls" /></a>
+<br/><strong><a href="https://github.com/anthonymerx/tracelens">tracelens</a></strong><br/>
 <sub>Every model call, tool call, token, and dollar of an agent run, on one timeline.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://antonsoo.github.io/veil/"><img src="assets/opera-minora/veil.jpg" width="100%" alt="veil: a prompt with personal details, about to be masked" /></a>
-<br/><strong><a href="https://github.com/antonsoo/veil">veil</a></strong><br/>
+<a href="https://anthonymerx.github.io/veil/"><img src="assets/opera-minora/veil.jpg" width="100%" alt="veil: a prompt with personal details, about to be masked" /></a>
+<br/><strong><a href="https://github.com/anthonymerx/veil">veil</a></strong><br/>
 <sub>Reversible masking of personal data in LLM calls, restored even mid-stream.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://antonsoo.github.io/fieldproof/"><img src="assets/opera-minora/fieldproof.jpg" width="100%" alt="fieldproof: an invoice with each extracted field highlighted beside a review list of verified and unsupported values" /></a>
-<br/><strong><a href="https://github.com/antonsoo/fieldproof">fieldproof</a></strong><br/>
+<a href="https://anthonymerx.github.io/fieldproof/"><img src="assets/opera-minora/fieldproof.jpg" width="100%" alt="fieldproof: an invoice with each extracted field highlighted beside a review list of verified and unsupported values" /></a>
+<br/><strong><a href="https://github.com/anthonymerx/fieldproof">fieldproof</a></strong><br/>
 <sub>Document extraction that shows its work: every field tied to the words it came from.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://antonsoo.github.io/horologium/"><img src="assets/opera-minora/horologium.jpg" width="100%" alt="horologium: a brass dial on parchment, its rings marking the ancient calendars" /></a>
-<br/><strong><a href="https://github.com/antonsoo/horologium">horologium</a></strong><br/>
+<a href="https://anthonymerx.github.io/horologium/"><img src="assets/opera-minora/horologium.jpg" width="100%" alt="horologium: a brass dial on parchment, its rings marking the ancient calendars" /></a>
+<br/><strong><a href="https://github.com/anthonymerx/horologium">horologium</a></strong><br/>
 <sub>What time is it in Babylon? Thirteen ancient calendars, live, on an Antikythera-style dial.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://antonsoo.github.io/splitscope/"><img src="assets/opera-minora/splitscope.jpg" width="100%" alt="splitscope: a speedrun's personal best, its splits, and the odds of beating it" /></a>
-<br/><strong><a href="https://github.com/antonsoo/splitscope">splitscope</a></strong><br/>
+<a href="https://anthonymerx.github.io/splitscope/"><img src="assets/opera-minora/splitscope.jpg" width="100%" alt="splitscope: a speedrun's personal best, its splits, and the odds of beating it" /></a>
+<br/><strong><a href="https://github.com/anthonymerx/splitscope">splitscope</a></strong><br/>
 <sub>Reads a speedrunner's splits and prices the odds of the next personal best.</sub>
 </td>
 </tr>
@@ -110,15 +110,15 @@ Small tools, most of them running in the browser with nothing to install; four a
 <!-- shelf:rest -->
 | Repository | What it is |
 | :-- | :-- |
-| [contextscope](https://github.com/antonsoo/contextscope) | What fills an LLM context window, and why the prompt cache keeps missing. |
-| [mcplint](https://github.com/antonsoo/mcplint) | Lints an MCP server's tools the way the model reads them. |
-| [trainspotter](https://github.com/antonsoo/trainspotter) | Reads a training run's logs and names what went wrong. |
-| [mergeglass](https://github.com/antonsoo/mergeglass) | Checks whether a LoRA update survived the merge, weight by weight, or quietly rounded away. |
-| [flakemap](https://github.com/antonsoo/flakemap) | Finds the flaky tests in a CI history, with honest error bars. |
-| [logdelta](https://github.com/antonsoo/logdelta) | Diffs logs by meaning, to show what the failing run did that the good one did not. |
-| [ghostchars](https://github.com/antonsoo/ghostchars) | Finds the characters you cannot see: Trojan Source, invisible Unicode, smuggled prompts. |
-| [stutterscope](https://github.com/antonsoo/stutterscope) | The stutter that an average frame rate hides. |
-| [am-i-unlucky](https://github.com/antonsoo/am-i-unlucky) | Exact drop-rate and pity math: unlucky, or is it the system? |
+| [contextscope](https://github.com/anthonymerx/contextscope) | What fills an LLM context window, and why the prompt cache keeps missing. |
+| [mcplint](https://github.com/anthonymerx/mcplint) | Lints an MCP server's tools the way the model reads them. |
+| [trainspotter](https://github.com/anthonymerx/trainspotter) | Reads a training run's logs and names what went wrong. |
+| [mergeglass](https://github.com/anthonymerx/mergeglass) | Checks whether a LoRA update survived the merge, weight by weight, or quietly rounded away. |
+| [flakemap](https://github.com/anthonymerx/flakemap) | Finds the flaky tests in a CI history, with honest error bars. |
+| [logdelta](https://github.com/anthonymerx/logdelta) | Diffs logs by meaning, to show what the failing run did that the good one did not. |
+| [ghostchars](https://github.com/anthonymerx/ghostchars) | Finds the characters you cannot see: Trojan Source, invisible Unicode, smuggled prompts. |
+| [stutterscope](https://github.com/anthonymerx/stutterscope) | The stutter that an average frame rate hides. |
+| [am-i-unlucky](https://github.com/anthonymerx/am-i-unlucky) | Exact drop-rate and pity math: unlucky, or is it the system? |
 <!-- /shelf:rest -->
 
 </details>
@@ -130,29 +130,29 @@ Small tools, most of them running in the browser with nothing to install; four a
 <!-- shelf:ancient -->
 | Repository | What it is |
 | :-- | :-- |
-| [stoicheia](https://github.com/antonsoo/stoicheia) | Euclid, Archimedes, and Pappus in Greek, Latin, and English, with working diagrams and the original printed pages. |
-| [zygon](https://github.com/antonsoo/zygon) | Archimedes' balance and floating bodies: operate them first, then read the conditions in Greek. |
-| [gonia](https://github.com/antonsoo/gonia) | Measured experiments in ancient architecture, from the Doric corner problem to Vitruvius' Ionic volute. |
-| [embater](https://github.com/antonsoo/embater) | Greek temples drawn from Vitruvius' own rules, then checked against real buildings. |
-| [syngraphe](https://github.com/antonsoo/syngraphe) | Turns a Greek building specification, the Piraeus naval storehouse, into a measured drawing. |
-| [dioptra](https://github.com/antonsoo/dioptra) | Hero's tunnel survey and distance counter, and Frontinus' Latin water pipes, tested by trial. |
-| [pnigeus](https://github.com/antonsoo/pnigeus) | The air regulator inside an ancient water organ, as Hero and Vitruvius describe it. |
-| [pyknon](https://github.com/antonsoo/pyknon) | The ancient Greek interval that vanishes between modern piano keys, made audible. |
-| [harmoniai](https://github.com/antonsoo/harmoniai) | Hear Cleonides' seven octave species, and why today's Dorian was his Phrygian. |
-| [sammu](https://github.com/antonsoo/sammu) | An Old Babylonian procedure for retuning nine strings, one at a time, from manuscripts found at Ur. |
-| [seked](https://github.com/antonsoo/seked) | Pyramid slopes from the Rhind papyrus in exact fractions, with the scribe's discrepancies left in. |
-| [rajju](https://github.com/antonsoo/rajju) | Cord geometry from the Sanskrit Śulbasūtras: a circle rule that runs large, and a ground staked out with a marked cord. |
-| [grama](https://github.com/antonsoo/grama) | The two grāmas of early Indian music: lower one string by a śruti, then read the Sanskrit. |
-| [haidao](https://github.com/antonsoo/haidao) | Liu Hui's sea-island survey in Classical Chinese, and a divisor that passes one sighting and fails the next. |
-| [shiguzhai](https://github.com/antonsoo/shiguzhai) | Ten ancient Chinese bronze bells: hear every reported pitch, and question the modern labels. |
-| [planisphere](https://github.com/antonsoo/planisphere) | A printable star wheel for any latitude and any century, the sky over Babylon included. |
-| [gnomon](https://github.com/antonsoo/gnomon) | Designs a working sundial for any place on Earth, ready to print or laser-cut. |
-| [horos](https://github.com/antonsoo/horos) | Aristotle's counterexamples: two worlds with the same premises, and the one object that breaks the conclusion. |
-| [traditio](https://github.com/antonsoo/traditio) | Roman ownership cases from Gaius: change one fact, follow the title, then read the Latin. |
-| [nautikon](https://github.com/antonsoo/nautikon) | An Athenian sea loan in Demosthenes' Greek: change the voyage and see what is still owed. |
-| [psephos](https://github.com/antonsoo/psephos) | Athenian juries by hand: the allotment, the secret ballot and the count, then the Greek that describes them. |
-| [akzent](https://github.com/antonsoo/akzent) | Verner's law, operated: move an old accent and watch the Gothic consonants answer. |
-| [tonemirror](https://github.com/antonsoo/tonemirror) | Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them. |
+| [stoicheia](https://github.com/anthonymerx/stoicheia) | Euclid, Archimedes, and Pappus in Greek, Latin, and English, with working diagrams and the original printed pages. |
+| [zygon](https://github.com/anthonymerx/zygon) | Archimedes' balance and floating bodies: operate them first, then read the conditions in Greek. |
+| [gonia](https://github.com/anthonymerx/gonia) | Measured experiments in ancient architecture, from the Doric corner problem to Vitruvius' Ionic volute. |
+| [embater](https://github.com/anthonymerx/embater) | Greek temples drawn from Vitruvius' own rules, then checked against real buildings. |
+| [syngraphe](https://github.com/anthonymerx/syngraphe) | Turns a Greek building specification, the Piraeus naval storehouse, into a measured drawing. |
+| [dioptra](https://github.com/anthonymerx/dioptra) | Hero's tunnel survey and distance counter, and Frontinus' Latin water pipes, tested by trial. |
+| [pnigeus](https://github.com/anthonymerx/pnigeus) | The air regulator inside an ancient water organ, as Hero and Vitruvius describe it. |
+| [pyknon](https://github.com/anthonymerx/pyknon) | The ancient Greek interval that vanishes between modern piano keys, made audible. |
+| [harmoniai](https://github.com/anthonymerx/harmoniai) | Hear Cleonides' seven octave species, and why today's Dorian was his Phrygian. |
+| [sammu](https://github.com/anthonymerx/sammu) | An Old Babylonian procedure for retuning nine strings, one at a time, from manuscripts found at Ur. |
+| [seked](https://github.com/anthonymerx/seked) | Pyramid slopes from the Rhind papyrus in exact fractions, with the scribe's discrepancies left in. |
+| [rajju](https://github.com/anthonymerx/rajju) | Cord geometry from the Sanskrit Śulbasūtras: a circle rule that runs large, and a ground staked out with a marked cord. |
+| [grama](https://github.com/anthonymerx/grama) | The two grāmas of early Indian music: lower one string by a śruti, then read the Sanskrit. |
+| [haidao](https://github.com/anthonymerx/haidao) | Liu Hui's sea-island survey in Classical Chinese, and a divisor that passes one sighting and fails the next. |
+| [shiguzhai](https://github.com/anthonymerx/shiguzhai) | Ten ancient Chinese bronze bells: hear every reported pitch, and question the modern labels. |
+| [planisphere](https://github.com/anthonymerx/planisphere) | A printable star wheel for any latitude and any century, the sky over Babylon included. |
+| [gnomon](https://github.com/anthonymerx/gnomon) | Designs a working sundial for any place on Earth, ready to print or laser-cut. |
+| [horos](https://github.com/anthonymerx/horos) | Aristotle's counterexamples: two worlds with the same premises, and the one object that breaks the conclusion. |
+| [traditio](https://github.com/anthonymerx/traditio) | Roman ownership cases from Gaius: change one fact, follow the title, then read the Latin. |
+| [nautikon](https://github.com/anthonymerx/nautikon) | An Athenian sea loan in Demosthenes' Greek: change the voyage and see what is still owed. |
+| [psephos](https://github.com/anthonymerx/psephos) | Athenian juries by hand: the allotment, the secret ballot and the count, then the Greek that describes them. |
+| [akzent](https://github.com/anthonymerx/akzent) | Verner's law, operated: move an old accent and watch the Gothic consonants answer. |
+| [tonemirror](https://github.com/anthonymerx/tonemirror) | Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them. |
 <!-- /shelf:ancient -->
 
 </details>
@@ -163,11 +163,11 @@ Small tools, most of them running in the browser with nothing to install; four a
 
 | Repository | What it is |
 | :-- | :-- |
-| [pneumonia-detection-xray-resnet](https://github.com/antonsoo/pneumonia-detection-xray-resnet) | A ResNet that reads chest X-rays for signs of pneumonia. |
-| [DiplomAI](https://github.com/antonsoo/DiplomAI) | An LLM and speech-recognition assistant that defuses an argument in real time. |
-| [LLM-Powered-Text-Enhancement-Suite](https://github.com/antonsoo/LLM-Powered-Text-Enhancement-Suite) | An LLM toolchain for rewriting, correcting, and sharpening prose. |
-| [customer-churn-prediction-streamlit](https://github.com/antonsoo/customer-churn-prediction-streamlit) | Predicting who is about to leave, while there is still time to ask them to stay. |
-| [codegen-llm](https://github.com/antonsoo/codegen-llm) | Experiments in teaching models to write code worth keeping. |
+| [pneumonia-detection-xray-resnet](https://github.com/anthonymerx/pneumonia-detection-xray-resnet) | A ResNet that reads chest X-rays for signs of pneumonia. |
+| [DiplomAI](https://github.com/anthonymerx/DiplomAI) | An LLM and speech-recognition assistant that defuses an argument in real time. |
+| [LLM-Powered-Text-Enhancement-Suite](https://github.com/anthonymerx/LLM-Powered-Text-Enhancement-Suite) | An LLM toolchain for rewriting, correcting, and sharpening prose. |
+| [customer-churn-prediction-streamlit](https://github.com/anthonymerx/customer-churn-prediction-streamlit) | Predicting who is about to leave, while there is still time to ask them to stay. |
+| [codegen-llm](https://github.com/anthonymerx/codegen-llm) | Experiments in teaching models to write code worth keeping. |
 
 </details>
 
@@ -213,8 +213,8 @@ Merged into other people's projects by their maintainers. Three favorites:
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antonsoo/antonsoo/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/antonsoo/antonsoo/output/snake.svg" alt="My contribution graph, being eaten by a snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anthonymerx/anthonymerx/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/anthonymerx/anthonymerx/output/snake.svg" alt="My contribution graph, being eaten by a snake" width="100%" />
 </picture>
 
 <sub>A serpent once grazed the offerings at Anchises' tomb (Aeneid 5.84-96). This one grazes on commits.</sub>
@@ -225,6 +225,6 @@ Merged into other people's projects by their maintainers. Three favorites:
 
 <div align="center">
 
-<sub>Drawn by code in <a href="https://github.com/antonsoo/antonsoo/tree/main/scripts">/scripts</a>, Greek and all.</sub>
+<sub>Drawn by code in <a href="https://github.com/anthonymerx/anthonymerx/tree/main/scripts">/scripts</a>, Greek and all.</sub>
 
 </div>
