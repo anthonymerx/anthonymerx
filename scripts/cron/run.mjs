@@ -23,7 +23,7 @@
 // still matches its generator. That check used to be verify.yml's job and is
 // now the only automated guard the generators have.
 //
-// THE BANNER. main holds five banner designs (assets/banner/<id>.svg, listed in
+// THE BANNER. main holds the banner designs (assets/banner/<id>.svg, listed in
 // scripts/banners.json) and the README shows output/banner.svg, as it shows the
 // snake. Every run copies the design for the current UTC hour there; the daemon
 // also runs that step alone every hour. Hourly commits go to output, not main,

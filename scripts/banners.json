@@ -83,5 +83,39 @@
       "frame": "rgba(40,30,20,0.30)"
     },
     "alt": "a three-ink screenprint of a red rocket and a gold crescent over a black aqueduct"
+  },
+  {
+    "id": "F-fair-pavilion",
+    "face": "sans",
+    "master": "fair-pavilion.png",
+    "cropX": 0.5,
+    "cx": 312,
+    "cy": 97,
+    "maxW": 524,
+    "colors": {
+      "name": "#292d2d",
+      "role1": "#743b28",
+      "role2": "#363b3b",
+      "rule": "#885236",
+      "frame": "rgba(62,51,34,0.3)"
+    },
+    "alt": "a painted space-age pavilion in travertine above a slender viaduct"
+  },
+  {
+    "id": "G-red-figure-sky",
+    "face": "serif",
+    "master": "red-figure-astronomer.png",
+    "cropX": 0.5,
+    "cx": 470,
+    "cy": 156,
+    "maxW": 530,
+    "colors": {
+      "name": "#f4d9ba",
+      "role1": "#efb17b",
+      "role2": "#e5ceb5",
+      "rule": "#ce8a59",
+      "frame": "rgba(225,183,146,0.32)"
+    },
+    "alt": "an astronomer in terracotta slip holding an armillary sphere under a crescent moon"
   }
 ]

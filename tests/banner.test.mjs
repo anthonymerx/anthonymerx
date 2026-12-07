@@ -23,11 +23,12 @@ test('rotation refuses an empty list rather than hanging nothing', () => {
 
 test('every design names its face, its art and its words', () => {
   assert.equal(new Set(ids).size, ids.length);
-  assert.equal(ids.length, 5);
+  assert.ok(ids.length > 0);
   for (const d of designs) {
     assert.match(d.id, /^[A-Z]-[a-z-]+$/, d.id);
     assert.ok(['serif', 'sans'].includes(d.face), d.id);
     const art = new URL(`../scripts/banner-art/${d.id}.jpg`, import.meta.url);
+    assert.ok(existsSync(new URL(`../assets/banner/${d.id}.svg`, import.meta.url)), `${d.id}: no banner`);
     assert.ok(existsSync(art), `${d.id}: no art`);
     assert.ok(statSync(art).size <= 350 * 1024, `${d.id}: art over 350 KB`);
     assert.ok(d.alt && !/[\u2013\u2014]/u.test(d.alt), `${d.id}: alt missing or dashed`);

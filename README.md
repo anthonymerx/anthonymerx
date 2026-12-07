@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/anthonymerx/anthonymerx/output/banner.svg" alt="Anthony Mercer, Founder and CEO of PRAVIEL, AI/ML and software engineer, over one of five paintings of the classical world as the 1960s imagined the future. A different one hangs each hour." width="100%" />
+<img src="https://raw.githubusercontent.com/anthonymerx/anthonymerx/output/banner.svg" alt="Anthony Mercer, Founder and CEO of PRAVIEL, AI/ML and software engineer, over art imagining the classical world through the eyes of the 1960s. A different one hangs each hour." width="100%" />
 
 <br/>
 

@@ -1,8 +1,8 @@
 // Which banner design hangs in a given hour. Pure, so the daemon, the job and
 // the tests agree on it. The designs and their order are scripts/banners.json's,
 // which the job reads from main at run time, so adding a design needs no
-// redeploy. The count is whole UTC hours since the epoch: five designs and a
-// 24-hour day share no factor, so each one visits every hour of the day in turn.
+// redeploy. The index advances each UTC hour. When the number of designs is
+// coprime to 24, every design visits every hour of the day.
 
 export const HOUR_MS = 3_600_000;
 
