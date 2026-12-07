@@ -1,9 +1,9 @@
 {
-  "name": "antonsoo-profile",
+  "name": "anthonymerx-profile",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "GitHub profile README for antonsoo, with bespoke Imperial-Roman SVG widgets.",
+  "description": "GitHub profile README for anthonymerx, with bespoke Imperial-Roman SVG widgets.",
   "scripts": {
     "gen:sententia": "node scripts/gen-sententia.mjs",
     "gen:banner": "node scripts/gen-banner.mjs",

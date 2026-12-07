@@ -31,8 +31,8 @@ COPY scripts/cron ./scripts/cron
 
 # Sensible defaults; Railway supplies GH_TOKEN as a service variable.
 # NODE_ENV is deliberately NOT set to production: see the npm ci note above.
-ENV PROFILE_USER=antonsoo \
-    PROFILE_REPO=antonsoo/antonsoo \
+ENV PROFILE_USER=anthonymerx \
+    PROFILE_REPO=anthonymerx/anthonymerx \
     PROFILE_RUN_AT=06:17
 
 CMD ["node", "scripts/cron/daemon.mjs"]

@@ -82,7 +82,7 @@ test('every local file the README points at must exist', (t) => {
     '<source srcset="assets/dark.svg 2x, https://example.com/x.svg" />',
     '![card](assets/sententia/missing%20card.svg "title")',
     '[scripts](scripts/) [site](https://praviel.com) [mail](mailto:a@b.c) [top](#about)',
-    '<a href="https://github.com/antonsoo"><img src="https://img.shields.io/x" /></a>',
+    '<a href="https://github.com/anthonymerx"><img src="https://img.shields.io/x" /></a>',
   ].join('\n'));
   mkdirSync(join(root, 'scripts'));
   assert.deepEqual(missingReferences(root), [

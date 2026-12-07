@@ -1,4 +1,4 @@
-// Shared SVG helpers for the antonsoo profile widgets.
+// Shared SVG helpers for the anthonymerx profile widgets.
 // Everything renders text as vector <path> via opentype.js so glyphs (incl.
 // polytonic Greek) are identical in every renderer and survive GitHub's Camo
 // image proxy with no font dependency.
