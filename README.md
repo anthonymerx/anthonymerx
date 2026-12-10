@@ -119,6 +119,8 @@ Small tools, most of them running in the browser with nothing to install; four a
 | [ghostchars](https://github.com/anthonymerx/ghostchars) | Finds the characters you cannot see: Trojan Source, invisible Unicode, smuggled prompts. |
 | [stutterscope](https://github.com/anthonymerx/stutterscope) | The stutter that an average frame rate hides. |
 | [am-i-unlucky](https://github.com/anthonymerx/am-i-unlucky) | Exact drop-rate and pity math: unlucky, or is it the system? |
+| [trivia](https://github.com/anthonymerx/trivia) | Two trivia games that ask how sure you are, then show the evidence behind each answer. |
+| [tonemirror](https://github.com/anthonymerx/tonemirror) | Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them. |
 <!-- /shelf:rest -->
 
 </details>
@@ -152,7 +154,6 @@ Small tools, most of them running in the browser with nothing to install; four a
 | [nautikon](https://github.com/anthonymerx/nautikon) | An Athenian sea loan in Demosthenes' Greek: change the voyage and see what is still owed. |
 | [psephos](https://github.com/anthonymerx/psephos) | Athenian juries by hand: the allotment, the secret ballot and the count, then the Greek that describes them. |
 | [akzent](https://github.com/anthonymerx/akzent) | Verner's law, operated: move an old accent and watch the Gothic consonants answer. |
-| [tonemirror](https://github.com/anthonymerx/tonemirror) | Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them. |
 <!-- /shelf:ancient -->
 
 </details>

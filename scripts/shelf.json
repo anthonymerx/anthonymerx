@@ -54,6 +54,16 @@
         "repo": "am-i-unlucky",
         "group": "Games",
         "line": "Exact drop-rate and pity math: unlucky, or is it the system?"
+      },
+      {
+        "repo": "trivia",
+        "group": "Games",
+        "line": "Two trivia games that ask how sure you are, then show the evidence behind each answer."
+      },
+      {
+        "repo": "tonemirror",
+        "group": "Language practice",
+        "line": "Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them."
       }
     ],
     "ancient": [
@@ -166,11 +176,6 @@
         "repo": "akzent",
         "group": "Ancient world",
         "line": "Verner's law, operated: move an old accent and watch the Gothic consonants answer."
-      },
-      {
-        "repo": "tonemirror",
-        "group": "Ancient world",
-        "line": "Draws your pitch contour over a reference voice, for tones and pitch accent, Ancient Greek among them."
       }
     ]
   }
