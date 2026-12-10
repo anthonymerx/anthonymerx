@@ -117,5 +117,73 @@
       "frame": "rgba(225,183,146,0.32)"
     },
     "alt": "an astronomer in terracotta slip holding an armillary sphere under a crescent moon"
+  },
+  {
+    "id": "H-cyanotype",
+    "face": "sans",
+    "master": "cyanotype.png",
+    "cropX": 0.5,
+    "cx": 322,
+    "cy": 169,
+    "maxW": 555,
+    "colors": {
+      "name": "#f5f1d8",
+      "role1": "#e4e6d6",
+      "role2": "#dae8ee",
+      "rule": "#bdc7b7",
+      "frame": "rgba(0,33,61,0.26)"
+    },
+    "alt": "a white heliostat and two rays of light on a Prussian blue cyanotype"
+  },
+  {
+    "id": "I-cameo",
+    "face": "serif",
+    "master": "cameo.png",
+    "cropX": 0.5,
+    "cx": 689,
+    "cy": 169,
+    "maxW": 550,
+    "colors": {
+      "name": "#e6f1d5",
+      "role1": "#ceebd7",
+      "role2": "#c2dccb",
+      "rule": "#a6c8b0",
+      "frame": "rgba(22,85,75,0.37)"
+    },
+    "alt": "a pale cameo-glass portrait of Selene with a crescent against deep petrol glass"
+  },
+  {
+    "id": "J-paper-galley",
+    "face": "sans",
+    "master": "paper-galley.png",
+    "cropX": 0.5,
+    "cx": 278,
+    "cy": 154,
+    "maxW": 495,
+    "colors": {
+      "name": "#142e4c",
+      "role1": "#803825",
+      "role2": "#193f68",
+      "rule": "#af5826",
+      "frame": "rgba(95,76,51,0.28)"
+    },
+    "alt": "a cut-paper Greek trading ship beneath a cobalt planetary ring"
+  },
+  {
+    "id": "K-lunar-relief",
+    "face": "serif",
+    "master": "lunar-relief.png",
+    "cropX": 0.5,
+    "cx": 315,
+    "cy": 144,
+    "maxW": 530,
+    "colors": {
+      "name": "#41352a",
+      "role1": "#694028",
+      "role2": "#433b32",
+      "rule": "#866d4d",
+      "frame": "rgba(71,48,26,0.29)"
+    },
+    "alt": "a lunar observatory carved into pale limestone with a colonnade at its base"
   }
 ]
